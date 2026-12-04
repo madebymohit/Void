@@ -7,12 +7,12 @@
 
 ## Downloads (v1.0.0)
 
-Grab both files from the **[Releases](../../releases/latest)** page:
+Grab both files from the **[Releases](https://github.com/madebymohit/Void/releases/latest)** page (or use the interactive guide at **[void-madebymohit.netlify.app](https://void-madebymohit.netlify.app)**):
 
 | File | Platform | What it does |
 |---|---|---|
 | **`VOID-android.apk`** | Android 10+ | Native Jetpack Compose music player + 3 rotating vinyl home widgets |
-| **`VOID-PC-Setup.exe`** | Windows 10 / 11 (64-bit) | 1-click silent PC Hub installer (Node engine, system tray, firewall, startup) |
+| **`VOID-PC-Setup.msi`** | Windows 10 / 11 (64-bit) | Native 1-click Windows Installer (`540 KB`) |
 
 ---
 
@@ -33,9 +33,9 @@ Grab both files from the **[Releases](../../releases/latest)** page:
    *(Extract ZIP → right-click `VBCABLE_Setup_x64.exe` → **Run as Administrator** → Install Driver → reboot if asked.)*
 2. *(Optional — for 4G/5G away from home)* Install **[Tailscale](https://tailscale.com/download/windows)** on your PC and **[Tailscale](https://play.google.com/store/apps/details?id=com.tailscale.ipn)** on your Android phone, signed into the same account.
 
-### Step 2 — Run `VOID-PC-Setup.exe` (Windows PC)
-1. Double-click **`VOID-PC-Setup.exe`** *(if Windows SmartScreen pops up, click **More info → Run anyway** — it's an unsigned indie build).*
-2. Click **INSTALL VOID HUB**.
+### Step 2 — Run `VOID-PC-Setup.msi` (Windows PC)
+1. Double-click **`VOID-PC-Setup.msi`** → click **Next → Install → Finish**.
+2. Wait ~20 seconds while it installs Node audio packages and automatically opens the VOID Dashboard (`http://127.0.0.1:8765`).
    - Auto-installs Node.js LTS (if missing) and audio packages (`ws` + `ffmpeg-static`).
    - Adds Windows Firewall TCP port `8765` and auto-start tray launcher.
    - Opens the VOID Dashboard (`http://127.0.0.1:8765`) and displays your **Hub URL** and **Pairing PIN**.
